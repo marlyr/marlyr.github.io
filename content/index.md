@@ -4,11 +4,11 @@
 
 ## About Me
 
-I am a postbac researcher at the NIH in the NIMH/Section on Functional Imaging Methods.
-My work involves neuroimaging analysis and developing software for real-time fMRI processing. 
-I'm interested in building tools to support scientific research.
+I am a research software engineer at the [Center for Scientific Software Engineering](https://ssecenter.cc.gatech.edu/) at Georgia Tech.
+Previously, I was a postbac researcher at the NIH in the [Section on Functional Imaging Methods](https://fim.nimh.nih.gov/), where I developed open-source software for real-time fMRI processing and analysis.
+I'm excited about building tools that support scientific research!
 
-In my free time, I enjoy figure skating, playing guitar, coding, and <a href="#" onclick="toggleArt(); return false;">drawing</a>.
+In my free time, I enjoy playing guitar, seeing live music, and <a href="#" onclick="toggleArt(); return false;">drawing</a>.
 
 <div class="art-grid" id="art-grid">
   <div class="art-thumb" onclick="openLightbox('/images/art/beckett.webp')">
@@ -23,12 +23,6 @@ In my free time, I enjoy figure skating, playing guitar, coding, and <a href="#"
 <div class="lightbox" id="lightbox" onclick="closeLightbox()">
   <img id="lightbox-img" src="" alt="art">
 </div>
-
-## Skills
-
-- Python (NumPy, pandas, scikit-learn, nibabel, Nilearn, etc.)
-- Bash, Linux, HPC
-- Currently learning: React, TypeScript, FastAPI
 
 ---
 
